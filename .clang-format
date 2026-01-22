@@ -1,0 +1,22 @@
+---
+# Language-specific settings
+Language: Cpp
+
+# Indentation and Spacing
+IndentWidth: 8
+TabWidth: 8
+UseTab: Never # Set to 'Always' if you want 8-space tabs instead of spaces
+
+# Common C Style preferences
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true
+  AfterControlStatement: false
+  AfterStruct: false
+  AfterEnum: false
+
+# Visual consistency
+ColumnLimit: 80
+AllowShortFunctionsOnASingleLine: None
+IndentCaseLabels: true
+---
